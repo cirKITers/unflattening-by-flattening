@@ -1,9 +1,7 @@
 # Unflattening by Flattening
 
-This project contains the numerical experiments and figure generator for
-*Unflattening by Flattening: How Input Distributions Shape Output Variance in
-Angle-Encoded Circuits*. The paper studies how input distributions and circuit
-algebras affect the trainability of quantum machine learning circuits.
+This project contains the numerical experiments and figure generator for our paper [*Unflattening by Flattening: How Input Distributions Shape Output Variance in Angle-Encoded Circuits*](https://doi.org/10.48550/arXiv.2610.01446).
+The paper studies how input distributions and circuit algebras affect the trainability of quantum machine learning circuits.
 
 Technology:
 
